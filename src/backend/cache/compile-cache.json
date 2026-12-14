@@ -1,0 +1,16 @@
+{
+  "C:\\Users\\PC MARKET CI\\defi-apps\\src\\backend\\contracts\\SimpleDeFiToken.sol": {
+    "jobHash": "solc-0_8_39-3ef1b0d69b357ee455712d4c0636e6beb452f807",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "C:\\Users\\PC MARKET CI\\defi-apps\\src\\backend\\artifacts\\src\\backend\\contracts\\SimpleDeFiToken.sol\\SimpleDeFiToken.json"
+    ],
+    "buildInfoPath": "C:\\Users\\PC MARKET CI\\defi-apps\\src\\backend\\artifacts\\build-info\\solc-0_8_39-3ef1b0d69b357ee455712d4c0636e6beb452f807.json",
+    "buildInfoOutputPath": "C:\\Users\\PC MARKET CI\\defi-apps\\src\\backend\\artifacts\\build-info\\solc-0_8_39-3ef1b0d69b357ee455712d4c0636e6beb452f807.output.json",
+    "typeFilePath": "C:\\Users\\PC MARKET CI\\defi-apps\\src\\backend\\artifacts\\src\\backend\\contracts\\SimpleDeFiToken.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "C:\\Users\\PC MARKET CI\\defi-apps\\src\\backend\\artifacts",
+    "emitsTypeDeclarations": true
+  }
+}
